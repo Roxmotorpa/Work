@@ -4,6 +4,8 @@ Este repositorio guarda el trabajo del equipo de marketing en un solo lugar: gu�
 
 Todo cambio queda registrado, con quién lo hizo y cuándo. Así siempre se puede volver a una versión anterior.
 
+> **ROX Intelligence:** estructura documental y operativa de IA de marketing en [`rox-intelligence/`](rox-intelligence/README.md).
+
 ## Cómo está organizado
 
 | Carpeta | Qué va aquí |

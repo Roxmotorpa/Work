@@ -1,0 +1,18 @@
+# ROX Intelligence — configuración (v0.1.0). Sin credenciales: nunca guardar tokens aquí.
+version: 0.1.0
+periodo_inicio: 2026-10-22
+zona_horaria: America/Panama
+reporte_diario_hora: "18:00"
+fuentes:
+  fabrica: { nombre: Feishu, url: "https://c9g8sn70gd.feishu.cn/docx/WCtQdMyvyoAVTtxPvwOcHIvTn3d", acceso_verificado: false }
+  manual_redes: { nombre: Social Media Guidelines Manual.pdf, ubicacion: Google Drive, acceso_verificado: true }
+  activos: { nombre: Google Drive ROX, modo: solo_lectura }
+  documentacion: { nombre: GitHub, repo: Roxmotorpa/Work }
+  operacion: { nombre: "Notion — ROX Master Hub — AI Marketing Operations" }
+jerarquia: [feishu, manual_redes, drive_oficial, confirmacion_rox_panama, derivados_internos]
+estados_contenido: [Borrador, En revisión, Aprobado, Programado, Publicado, Desaprobado, Bloqueado]
+estados_campana: [Propuesta, Aprobada, Programada, Activa, Pausada, Cerrada]
+formatos: ["4:5", "9:16"]
+hashtags_obligatorios: ["#ROX", "#ROXMotor", "#GlidingLuxury"]
+acciones_bloqueadas_sin_aprobacion: [publicar, activar_campana, cambiar_presupuesto, enviar_comunicacion_externa, modificar_drive]
+agentes: [central, brand_guardian, producto, activos, calendario, copy_panama, diseno, calidad, comunidad_leads, pauta, metricas]
