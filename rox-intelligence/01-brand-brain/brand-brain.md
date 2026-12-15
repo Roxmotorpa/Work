@@ -20,6 +20,9 @@ Familias 30+, road trippers, empresarios, empresas/flotas. Concentración en Ciu
 5. Seguridad y tecnología.
 6. Respaldo local (taller, repuestos) — ⏳ detalle de servicios a confirmar.
 
+## Portafolio
+Solo **ROX** (ROX 01 y ROX ADAMAS). Otras marcas (Maserati, Ducati, etc.) **no se manejan ni se mencionan** — confirmado por ROX el 2026-12-15 ✅.
+
 ## Qué NO es el Brand Brain
 No es un Brand Kit. No define paletas ni tipografías propias. Toda referencia visual remite a `reglas-visuales-fabrica.md`.
 

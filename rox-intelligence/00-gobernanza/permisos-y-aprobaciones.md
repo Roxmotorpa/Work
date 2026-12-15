@@ -19,6 +19,6 @@
 3. **Acceso admin a Ads Manager** y verificación de la cuenta publicitaria (pendiente según fichas de oct–nov) para pauta/métricas.
 4. **Escritura en Drive** (crear carpetas de versiones) — hoy solo lectura.
 5. **Token de Instagram** con alcance acordado (orgánico vs anuncios) — ver riesgos.
-6. **Mención pública del grupo Maserati/Ducati** — confirmar con gerencia.
+6. ~~Mención del grupo Maserati/Ducati~~ — resuelto: no se mencionan otras marcas (ROX, 2026-12-15).
 7. **Uso de herramientas generativas** (Canva, Higgsfield, Runway) con vehículos reales: política de «fondo IA declarado».
 8. **Fusión de este trabajo** a la rama principal del repo.

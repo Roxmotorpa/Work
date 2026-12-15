@@ -10,7 +10,7 @@
 | 6 | WhatsApp ventas +507 6567-6779: responsable | ROX Panamá | CTA |
 | 7 | Nombre de usuario IG: actual `@roxpanama` vs manual `roxmotor.pa`; nombre `ROX PANAMA` | ROX | Cuenta |
 | 8 | Condición de «distribuidor oficial y único», fecha nov-2025 | ROX | Claims de autoridad |
-| 9 | Cómo mencionar Maserati/Ducati | Gerencia | Claims |
+| 9 | ~~Cómo mencionar Maserati/Ducati~~ **Resuelto 2026-12-15**: solo ROX; no mencionar otras marcas | ROX (confirmado) | — |
 | 10 | Aprobadores y horarios de aprobación | ROX | Flujo |
 | 11 | Derechos y estado de fotos con personas (ej. prensa en showroom) | ROX | Activos |
 | 12 | Logos y avatar VI oficiales en formato vectorial | Fábrica | Diseño |

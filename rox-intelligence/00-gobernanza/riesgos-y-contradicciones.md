@@ -8,7 +8,7 @@
 | R4 | **Vadeo ROX 01**: «600 mm» en ficha rápida vs «600 mm dinámico / 700 mm estático» en ficha técnica; Adamas 770 mm solo en modo Recovery | fichas | Citar solo valor con condición y fuente de fábrica |
 | R5 | **Autonomía:** cifras WLTC (235 eléctrica, 1.115/1.226 total) y CLTC (282); la ficha rápida habla de «>1.100 km» para ROX 01 y la guía v1 «más de 1.100 km» para ambos (Adamas es 1.226) | fichas | Siempre indicar ciclo + disclaimer |
 | R6 | **Pilar «lujo a la altura de Range Rover…»**: comparaciones vienen del catálogo; riesgo de claim comparativo | guía v1 | Solo si Feishu/ROX lo autoriza; nunca «mejor que» |
-| R7 | **«Distribuidor oficial y único», Maserati/Ducati**: sin documento fuente | guía v1 | Confirmar antes de usar |
+| R7 | **Maserati/Ducati: RESUELTO por ROX (2026-12-15)**: solo se maneja ROX; no se mencionan otras marcas. La guía v1 (`marca/guia-de-marca.md`) y la ficha aún las citan y quedan **obsoletas en ese punto**. «Distribuidor oficial y único»: sigue sin documento fuente | guía v1, confirmación ROX | No usar otras marcas; confirmar «oficial y único» |
 | R8 | **Cuenta IG** no sigue el manual (usuario/nombre/bio) | diagnóstico 25-oct | Decisión de ROX |
 | R9 | **Showroom:** dirección «pendiente»; existe nota de no mencionar «El Tornillo» | ficha | Confirmar y fijar texto único |
 | R10 | **Fondos IA** en piezas (Casco Antiguo, Cinta Costera): riesgo de engaño y de ‘look Miami’ no panameño | Notion, auditoría 8-dic | Declarar «fondo creado con IA; el vehículo es real» (ya usado) y priorizar fotos reales |

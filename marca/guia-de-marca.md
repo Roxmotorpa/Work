@@ -1,5 +1,7 @@
 # Guía de marca: ROX Motor Panamá
 
+> ⚠️ **Corrección (2026-12-15):** ROX confirmó que solo maneja ROX. Ignorar toda mención a Maserati/Ducati o a otras marcas en este documento (secciones 1, 5 y 6). Ver `rox-intelligence/01-brand-brain/claims-permitidos-y-prohibidos.md`.
+
 > Versión 1 (noviembre 2026). Pendiente: completar la identidad visual con el manual de marca oficial.
 
 ## 1. Quiénes somos
