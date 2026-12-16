@@ -1,9 +1,17 @@
 # Registro de cambios y versiones
 
-Formato: `AAAA-MM-DD · vX.Y · autor · cambio · archivos`. Versionado semántico: **X** cambios de reglas de marca/claims, **Y** ajustes de contenido de registros. Todo cambio de reglas visuales o claims requiere aprobación de ROX.
+Formato: `vX.Y.Z · AAAA-MM-DD · autor · cambio · archivos`. Versionado semántico: **X** cambio estructural mayor, **Y** cambios de reglas de marca/claims, **Z** ajustes de contenido de registros. La versión vigente es la más reciente de este archivo y debe coincidir con `README.md` y `config/rox-intelligence.yml`. Todo cambio de reglas visuales o claims requiere aprobación de ROX.
+
+## v0.2.0 · 2026-12-16 · Claude (a solicitud de ROX, tras revisión del PR #2)
+- `marca/guia-de-marca.md` archivada como obsoleta en `archivo/obsoleto/guia-de-marca-v1.md`; en `marca/` queda un puntero sin menciones a otras marcas ni claims.
+- Eliminadas de `rox-intelligence/` las menciones nominales a otras marcas; alcance: solo ROX, ROX 01 y ROX ADAMAS.
+- «Claims permitidos» renombrado a «Candidatos pendientes de verificación» (`claims-candidatos-y-prohibidos.md`); retirado todo claim sin fuente confirmada.
+- Versión unificada en 0.2.0 (README, CHANGELOG, config). Frase «pendiente de verificación» para todo lo que depende de Feishu.
+- README raíz con fila de `rox-intelligence/` y `archivo/`; plantilla de calendario con modelo, pilar, hashtags, activo y aprobador.
+- Verificado: el PR muestra 22 archivos = 20 en `rox-intelligence/` + `README.md` raíz + guía de marca.
 
 ## v0.1.1 · 2026-12-15 · Claude (a solicitud de ROX)
-- Decisión de ROX: solo se maneja ROX; no se mencionan Maserati, Ducati ni otras marcas. Actualizados claims, riesgos (R7), pendientes (#9), permisos, Brand Brain y aviso en `marca/guia-de-marca.md`.
+- Decisión de ROX: solo se maneja ROX; no se mencionan otras marcas. Actualizados claims, riesgos (R7), pendientes (#9), permisos y Brand Brain.
 
 ## v0.1.0 · 2026-12-15 · Claude (a solicitud de ROX)
 - Creación de la estructura base `rox-intelligence/` (gobernanza, Brand Brain, productos, activos, operación, config).

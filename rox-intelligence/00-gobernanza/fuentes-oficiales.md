@@ -7,10 +7,10 @@
 | F1 | GitHub `Roxmotorpa/Work` (privado) | ✅ leído | Rama por defecto: `claude/repositorio-t7qbcg` (ver riesgos) |
 | F2 | Notion «ROX Master Hub — AI Marketing Operations» | ✅ leído (hub + «Publishing OS»; listado del Content Calendar) | Última revisión del hub: 23-nov-2026; verificación Notion: «unverified» |
 | F3 | Google Drive (carpeta «manuales y guidebooks», fotos de estudio, «Recursos») | ✅ listado y lectura puntual | Casi todo es de solo lectura (`canEdit:false`); no se tocó nada |
-| F4 | Manual de fábrica en Feishu (`c9g8sn70gd.feishu.cn/docx/WCtQdMyvyoAVTtxPvwOcHIvTn3d`) | ❌ **NO accedido**: el host está fuera de la red permitida de la sesión | Bloquea reglas visuales de fábrica; ver `pendientes-de-confirmar.md` |
+| F4 | Manual de fábrica en Feishu (`c9g8sn70gd.feishu.cn/docx/WCtQdMyvyoAVTtxPvwOcHIvTn3d`) | ❌ **NO accedido**: el host está fuera de la red permitida de la sesión | Reglas visuales de fábrica: pendiente de verificación; ver `pendientes-de-confirmar.md` |
 | F5 | `Social Media Guidelines Manual.pdf` (Drive) | ✅ leído (texto; las imágenes de ejemplo no se vieron) | Complementario |
 
-Derivados internos ya existentes (NO son autoridad; se usan solo como pista y se marcan): `marca/guia-de-marca.md`, fichas del proyecto (`00_FICHA_ROX_PANAMA.md`, `01_FICHA_TECNICA_ROX01_ADAMAS.md`), `2026-10-25_diagnostico_inicial.md`, auditoría de feed del 8-dic.
+Derivados internos ya existentes (NO son autoridad; se usan solo como pista y se marcan): `archivo/obsoleto/guia-de-marca-v1.md` (obsoleta), fichas del proyecto (`00_FICHA_ROX_PANAMA.md`, `01_FICHA_TECNICA_ROX01_ADAMAS.md`), `2026-10-25_diagnostico_inicial.md`, auditoría de feed del 8-dic.
 
 ## Jerarquía cuando hay conflicto
 
@@ -26,7 +26,7 @@ Si dos fuentes del mismo nivel chocan: no se publica; se registra en `riesgos-y-
 
 | Tipo de información | Fuente oficial | Registro operativo (Notion/GitHub) | Estado |
 |---|---|---|---|
-| Identidad visual (logo, color, tipografía, composición) | F4 Feishu | `01-brand-brain/reglas-visuales-fabrica.md` | ⏳ sin acceso a F4 |
+| Identidad visual (logo, color, tipografía, composición) | F4 Feishu | `01-brand-brain/reglas-visuales-fabrica.md` | pendiente de verificación (sin acceso a F4) |
 | Especificaciones técnicas | F4 + catálogo oficial en Drive | `02-productos/registro-productos.md` | ⚠️ solo derivado (configuradores globales) |
 | Colores y versiones vendidos en Panamá | ROX Panamá | registro de productos | ⏳ |
 | Precios, ofertas, financiamiento | ROX Panamá (aprobación explícita) | — (no se registran públicamente) | ⏳ prohibido publicar |

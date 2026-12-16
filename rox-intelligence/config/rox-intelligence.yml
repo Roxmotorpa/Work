@@ -1,10 +1,10 @@
-# ROX Intelligence — configuración (v0.1.0). Sin credenciales: nunca guardar tokens aquí.
-version: 0.1.0
+# ROX Intelligence — configuración (v0.2.0). Sin credenciales: nunca guardar tokens aquí.
+version: 0.2.0
 periodo_inicio: 2026-10-22
 zona_horaria: America/Panama
 reporte_diario_hora: "18:00"
 fuentes:
-  fabrica: { nombre: Feishu, url: "https://c9g8sn70gd.feishu.cn/docx/WCtQdMyvyoAVTtxPvwOcHIvTn3d", acceso_verificado: false }
+  fabrica: { nombre: Feishu, url: "https://c9g8sn70gd.feishu.cn/docx/WCtQdMyvyoAVTtxPvwOcHIvTn3d", acceso_verificado: false, estado: "pendiente de verificación" }
   manual_redes: { nombre: Social Media Guidelines Manual.pdf, ubicacion: Google Drive, acceso_verificado: true }
   activos: { nombre: Google Drive ROX, modo: solo_lectura }
   documentacion: { nombre: GitHub, repo: Roxmotorpa/Work }

@@ -2,7 +2,7 @@
 
 | # | Dato | Quién lo confirma | Bloquea |
 |---|---|---|---|
-| 1 | Contenido del manual de fábrica en Feishu (identidad, logo, color, tipografía, composición, claims) | Acceso de red o export | Reglas visuales, Brand Brain |
+| 1 | Manual de fábrica en Feishu (identidad, logo, color, tipografía, composición, claims): **pendiente de verificación** | Acceso de red o export | Reglas visuales, Brand Brain |
 | 2 | Versiones y colores realmente vendidos en Panamá (ROX 01: ¿verde?; Adamas: ¿verde esmeralda?) | ROX Panamá | Registro de productos |
 | 3 | Especificaciones **para la versión de Panamá** (hoy solo globales de configuradores del 4-nov) | ROX / catálogo | Claims técnicos |
 | 4 | Precios, garantía, financiamiento (condiciones) | ROX Panamá | Respuestas de ventas |
@@ -10,7 +10,7 @@
 | 6 | WhatsApp ventas +507 6567-6779: responsable | ROX Panamá | CTA |
 | 7 | Nombre de usuario IG: actual `@roxpanama` vs manual `roxmotor.pa`; nombre `ROX PANAMA` | ROX | Cuenta |
 | 8 | Condición de «distribuidor oficial y único», fecha nov-2025 | ROX | Claims de autoridad |
-| 9 | ~~Cómo mencionar Maserati/Ducati~~ **Resuelto 2026-12-15**: solo ROX; no mencionar otras marcas | ROX (confirmado) | — |
+| 9 | ~~Mención de otras marcas~~ **Resuelto 2026-12-15**: solo ROX | ROX (confirmado) | — |
 | 10 | Aprobadores y horarios de aprobación | ROX | Flujo |
 | 11 | Derechos y estado de fotos con personas (ej. prensa en showroom) | ROX | Activos |
 | 12 | Logos y avatar VI oficiales en formato vectorial | Fábrica | Diseño |

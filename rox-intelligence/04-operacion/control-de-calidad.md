@@ -3,7 +3,7 @@
 ## Checklist previo a aprobación
 - [ ] Vehículo, emblema y proporciones correctos; color existente en Panamá.
 - [ ] Reglas visuales de fábrica cumplidas (cuando F4 esté disponible).
-- [ ] Todo claim técnico tiene fuente y disclaimer (`claims-permitidos-y-prohibidos.md`).
+- [ ] Todo claim técnico tiene fuente y disclaimer (`claims-candidatos-y-prohibidos.md`).
 - [ ] Sin precios/ofertas/comparativos no autorizados.
 - [ ] Copy 2–3 líneas, ortografía impecable, tono de marca.
 - [ ] Hashtags de marca, modelo, contenido y regionales.
