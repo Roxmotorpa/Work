@@ -17,7 +17,7 @@ Derivados internos ya existentes (NO son autoridad; se usan solo como pista y se
 1. **F4 Feishu** (fábrica) — gana en identidad, composición visual, especificaciones y claims de producto.
 2. **F5 Social Media Guidelines Manual** — gana en operación de redes (nombres, bio, hashtags, tipos de contenido).
 3. **Documentos oficiales de fábrica en Drive** (catálogo ROX 01, ROX-ADAMAS-EGY.pdf, SOP de leads, manual de eventos).
-4. **Confirmaciones escritas de ROX Panamá** (gerencia): precios, showroom, WhatsApp, ofertas, horario, menciones de grupo.
+4. **Confirmaciones escritas de ROX Panamá** (gerencia): precios, showroom, WhatsApp, ofertas, horario.
 5. **Derivados internos** (guía de marca v1, fichas): solo orientativos hasta ser contrastados.
 
 Si dos fuentes del mismo nivel chocan: no se publica; se registra en `riesgos-y-contradicciones.md` y se pregunta a ROX.

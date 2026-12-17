@@ -1,6 +1,6 @@
 # ROX Intelligence — estructura base
 
-> Versión 0.2.0 · 2026-12-16 · Estado: **estructura documental. Sin contenido, diseños, publicaciones ni campañas.**
+> Versión 0.2.1 · 2026-12-17 · Estado: **estructura documental. Sin contenido, diseños, publicaciones ni campañas.**
 > Periodo de trabajo relevante: desde el **22-oct-2026**.
 
 Sistema operativo de marketing de ROX Motor Panamá. Cada herramienta tiene un único rol:

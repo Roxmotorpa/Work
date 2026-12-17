@@ -2,6 +2,9 @@
 
 Formato: `vX.Y.Z · AAAA-MM-DD · autor · cambio · archivos`. Versionado semántico: **X** cambio estructural mayor, **Y** cambios de reglas de marca/claims, **Z** ajustes de contenido de registros. La versión vigente es la más reciente de este archivo y debe coincidir con `README.md` y `config/rox-intelligence.yml`. Todo cambio de reglas visuales o claims requiere aprobación de ROX.
 
+## v0.2.1 · 2026-12-17 · Claude (a solicitud de ROX)
+- Alcance confirmado: solo ROX, ROX 01 y ROX ADAMAS. Quitadas frases genéricas de «grupo» en `fuentes-oficiales.md` y `claims-candidatos-y-prohibidos.md`.
+
 ## v0.2.0 · 2026-12-16 · Claude (a solicitud de ROX, tras revisión del PR #2)
 - `marca/guia-de-marca.md` archivada como obsoleta en `archivo/obsoleto/guia-de-marca-v1.md`; en `marca/` queda un puntero sin menciones a otras marcas ni claims.
 - Eliminadas de `rox-intelligence/` las menciones nominales a otras marcas; alcance: solo ROX, ROX 01 y ROX ADAMAS.

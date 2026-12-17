@@ -1,5 +1,5 @@
-# ROX Intelligence — configuración (v0.2.0). Sin credenciales: nunca guardar tokens aquí.
-version: 0.2.0
+# ROX Intelligence — configuración (v0.2.1). Sin credenciales: nunca guardar tokens aquí.
+version: 0.2.1
 periodo_inicio: 2026-10-22
 zona_horaria: America/Panama
 reporte_diario_hora: "18:00"

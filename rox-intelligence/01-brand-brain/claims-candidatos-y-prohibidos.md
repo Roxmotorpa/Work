@@ -25,7 +25,7 @@ Alcance: solo **ROX**, **ROX 01** y **ROX ADAMAS**.
 ## Prohibidos (hasta nueva orden)
 - Precios, descuentos, promociones, financiamiento con cifras, «oferta», fechas límite — salvo confirmación escrita de ROX.
 - Superlativos vacíos («el mejor», «el más avanzado/lujoso del mundo»).
-- Comparativos con otras marcas, y cualquier mención de otras marcas o de un grupo de marcas. ROX confirmó (2026-12-15) que solo se maneja ROX ✅.
+- Comparativos con otras marcas y cualquier mención de marcas que no sean ROX. Alcance: solo ROX, ROX 01 y ROX ADAMAS (confirmado por ROX, 2026-12-17) ✅.
 - Citar la autonomía sin ciclo ni disclaimer.
 - Afirmar «distribuidor oficial y único» sin documento fuente.
 - Mencionar «El Tornillo» en respuestas públicas; usar «Messenger» como canal (se invita «por DM»).
