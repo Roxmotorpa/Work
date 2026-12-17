@@ -14,6 +14,8 @@ Todo cambio queda registrado, con quién lo hizo y cuándo. Así siempre se pued
 | `recursos/` | Logos, fotos de vehículos e imágenes aprobadas |
 | `reportes/` | Reportes mensuales y de cierre de campaña |
 | `plantillas/` | Formatos para copiar y llenar (brief, calendario, reporte) |
+| `rox-intelligence/` | Estructura de ROX Intelligence: gobernanza, Brand Brain, productos, activos, operación y configuración |
+| `archivo/obsoleto/` | Documentos reemplazados, solo como historial (no usar) |
 
 ## Cómo empezar una campaña nueva
 
