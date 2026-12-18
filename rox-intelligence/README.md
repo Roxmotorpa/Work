@@ -1,6 +1,6 @@
 # ROX Intelligence — estructura base
 
-> Versión 0.2.1 · 2026-12-17 · Estado: **estructura documental. Sin contenido, diseños, publicaciones ni campañas.**
+> Versión 0.3.0 · 2026-12-18 · Estado: **estructura documental con reglas de fábrica (Feishu). Sin contenido, diseños, publicaciones ni campañas.**
 > Periodo de trabajo relevante: desde el **22-oct-2026**.
 
 Sistema operativo de marketing de ROX Motor Panamá. Cada herramienta tiene un único rol:
@@ -37,6 +37,7 @@ rox-intelligence/
 ├── 03-activos/biblioteca-de-activos.md
 ├── 04-operacion/
 │   ├── calendario-editorial.md
+│   ├── diferencias-calendario-vs-feishu.md
 │   ├── flujo-de-aprobacion.md
 │   ├── control-de-calidad.md
 │   ├── registro-de-campanas.md

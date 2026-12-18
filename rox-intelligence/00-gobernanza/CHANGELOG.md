@@ -2,6 +2,15 @@
 
 Formato: `vX.Y.Z · AAAA-MM-DD · autor · cambio · archivos`. Versionado semántico: **X** cambio estructural mayor, **Y** cambios de reglas de marca/claims, **Z** ajustes de contenido de registros. La versión vigente es la más reciente de este archivo y debe coincidir con `README.md` y `config/rox-intelligence.yml`. Todo cambio de reglas visuales o claims requiere aprobación de ROX.
 
+## v0.3.0 · 2026-12-18 · Claude (a solicitud de ROX)
+- Feishu (`reglas_fabrica_feishu_ES.md`, leído 17-dic) como fuente principal; prevalece sobre el PDF y el calendario.
+- Hashtags reemplazados por los de Feishu (`#ROX` + vehículo; `#ROX_[Lugar]`, `#ROXowners`, `#ROXService` condicionales); `#ROXMotor`, `#GlidingLuxury` y `#ROXPanama` ya no son automáticos.
+- Claims: 13 aprobados por Feishu (§A) y el resto pendiente (§B); prohibiciones de Feishu añadidas.
+- Pendientes: registro oficial de `@roxpanama`; ROX VI Guidelines v2.1 (reglas visuales no definitivas); artes de fábrica sin localizar.
+- Nuevo `04-operacion/diferencias-calendario-vs-feishu.md` (diferencias, artes de fábrica, borradores de Navidad 24-dic y Año Nuevo 1-ene; sin publicar).
+- Archivos: brand-brain, idioma-y-copy, claims, reglas-visuales, fuentes, pendientes, riesgos (R18–R22), control de calidad, calendario-editorial, config.
+- Aprobó (nombre, fecha): pendiente de ROX.
+
 ## v0.2.1 · 2026-12-17 · Claude (a solicitud de ROX)
 - Alcance confirmado: solo ROX, ROX 01 y ROX ADAMAS. Quitadas frases genéricas de «grupo» en `fuentes-oficiales.md` y `claims-candidatos-y-prohibidos.md`.
 

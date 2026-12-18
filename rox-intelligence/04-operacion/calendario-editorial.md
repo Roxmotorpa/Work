@@ -18,6 +18,9 @@ Fecha/hora · canal · formato (4:5, 9:16) · modelo · pilar · copy (2–3 lí
 - Calendario mensual se envía a aprobación en la última semana del mes anterior (regla vigente desde el ciclo de enero-2026; el calendario de diciembre ya existe y no cumple esta regla).
 - Nada se programa en esta fase.
 
+## Reglas Feishu que aplican al calendario (v0.3.0)
+Ver `diferencias-calendario-vs-feishu.md`: hashtags, artes oficiales de fábrica, claims exactos, mínimos mensuales por tipo de contenido, Navidad (24-dic) y Año Nuevo (1-ene) con texto de fábrica.
+
 ## Calendarios existentes (decisión pendiente)
 Ya existen `diciembre_2026/Calendario_ROX_Diciembre_2026.xlsx`, `diciembre_2026/artes_diciembre/` y la base de Notion «Content Calendar ROX Panamá». Este PR no los adopta ni los modifica. Decisión pendiente de ROX: adoptarlos tras pasar por QA y aprobación bajo estas reglas, o rehacerlos. Hasta entonces, nada se programa ni se publica.
 
