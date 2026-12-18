@@ -1,18 +1,24 @@
-# ROX Intelligence — configuración (v0.2.1). Sin credenciales: nunca guardar tokens aquí.
-version: 0.2.1
+# ROX Intelligence — configuración (v0.3.0). Sin credenciales: nunca guardar tokens aquí.
+version: 0.3.0
 periodo_inicio: 2026-10-22
 zona_horaria: America/Panama
 reporte_diario_hora: "18:00"
 fuentes:
-  fabrica: { nombre: Feishu, url: "https://c9g8sn70gd.feishu.cn/docx/WCtQdMyvyoAVTtxPvwOcHIvTn3d", acceso_verificado: false, estado: "pendiente de verificación" }
+  fabrica: { nombre: Feishu, url: "https://c9g8sn70gd.feishu.cn/docx/WCtQdMyvyoAVTtxPvwOcHIvTn3d", acceso_verificado: "indirecto (traduccion 2026-12-17)", archivo_local: "diciembre_2026/fabrica/reglas_fabrica_feishu_ES.md", pendiente: ["ROX VI Guidelines v2.1"] }
   manual_redes: { nombre: Social Media Guidelines Manual.pdf, ubicacion: Google Drive, acceso_verificado: true }
   activos: { nombre: Google Drive ROX, modo: solo_lectura }
   documentacion: { nombre: GitHub, repo: Roxmotorpa/Work }
   operacion: { nombre: "Notion — ROX Master Hub — AI Marketing Operations" }
-jerarquia: [feishu, manual_redes, drive_oficial, confirmacion_rox_panama, derivados_internos]
+jerarquia: [feishu, manual_redes_pdf, drive_oficial, confirmacion_rox_panama, derivados_internos]  # Feishu prevalece sobre el PDF y el calendario
 estados_contenido: [Borrador, En revisión, Aprobado, Programado, Publicado, Desaprobado, Bloqueado]
 estados_campana: [Propuesta, Aprobada, Programada, Activa, Pausada, Cerrada]
 formatos: ["4:5", "9:16"]
-hashtags_obligatorios: ["#ROX", "#ROXMotor", "#GlidingLuxury"]
+hashtags_obligatorios: ["#ROX"]          # Feishu: en todas las publicaciones (excepto X)
+hashtags_por_vehiculo: ["#ROX01", "#ROXADAMAS"]
+hashtags_condicionales: { "#ROX_[Lugar]": "solo campanas de marketing", "#ROXowners": "historias de propietarios", "#ROXService": "servicios del concesionario" }
+hashtags_no_automaticos: ["#ROXMotor", "#GlidingLuxury", "#ROXPanama"]  # solo del PDF/calendario; Feishu no los lista
+hashtags_max_instagram: 10
+cuenta_registrada_con_sede: false          # PENDIENTE: confirmar @roxpanama; sin registro no se publica ni se pauta
+reglas_visuales_definitivas: false         # PENDIENTE: ROX VI Guidelines v2.1
 acciones_bloqueadas_sin_aprobacion: [publicar, activar_campana, cambiar_presupuesto, enviar_comunicacion_externa, modificar_drive]
 agentes: [central, brand_guardian, producto, activos, calendario, copy_panama, diseno, calidad, comunidad_leads, pauta, metricas]

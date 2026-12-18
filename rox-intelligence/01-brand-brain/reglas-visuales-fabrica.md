@@ -1,6 +1,12 @@
 # Reglas visuales y de composición de fábrica
 
-> ⏳ **Estado: pendiente de verificación.** La fuente de autoridad (manual Feishu) no pudo leerse en esta sesión. No se define identidad visual propia. Lo que sigue se limita a (a) lo explícito en F5 y el Master Hub y (b) observaciones sobre el vehículo que **no son reglas de fábrica** hasta verificarse con Feishu.
+> ⏳ **Estado: reglas visuales definitivas NO disponibles.** `ROX VI Guidelines v2.1` (logotipo, colores, tipografías oficiales) **no se ha revisado** (está en una carpeta de Drive que el conector no ve). Hasta leerlo no se usan reglas visuales como definitivas ni se adoptan paletas/tipografías (incluidos el «Kit dorado», el acento Desert Gold y TT Norms Pro del calendario de diciembre: son propios, no de fábrica).
+>
+> Lo que sí está respaldado por Feishu (§5–6 de `reglas_fabrica_feishu_ES.md`): tema Q4 «The ROX Way of Living»; palabras del Key Visual (lujo sereno, elegancia, azul de atardecer, resort urbano; picos nevados; aventura, deporte, dunas, libertad costera); Key Visual en 16:9, 9:16, 4:5 y 3:1; pósters 4:5 de Navidad, Año Nuevo y estilo de vida; no sobreeditar imágenes que distorsionen el vehículo; avatar y banner solo de la guía VI de la sede.
+>
+> Regla de uso: **priorizar artes oficiales de fábrica** (Navidad, Año Nuevo, Living Elegantly/Passionately/Boundlessly) y no producir diseños propios que los sustituyan mientras existan activos aplicables. Cambiar o bloquear cualquier arte propio que no respete composición, identidad visual o producto.
+>
+> (Nota histórica: el estado anterior decía que Feishu no podía leerse.) No se define identidad visual propia. Lo que sigue se limita a (a) lo explícito en F5 y el Master Hub y (b) observaciones sobre el vehículo que **no son reglas de fábrica** hasta verificarse con Feishu.
 
 ## A. Reglas explícitas (verificadas)
 - Usar el **avatar VI global unificado** (F5) ✅
@@ -17,7 +23,7 @@ Origen: auditoría interna del 8-dic-2026 sobre fotos de estudio. Verificar ante
 - Prohibido: inventar letras «ROX» iluminadas u otros logos; placas ajenas.
 - ROX 01: parrilla de malla fina negra; portón liso. ⏳ Adamas: ver registro de productos.
 
-## C. Por completar desde Feishu (pendiente de verificación) ⏳
+## C. Por completar desde ROX VI Guidelines v2.1 y el resto de Feishu (pendiente) ⏳
 Logo (versiones, espacio de seguridad, mínimos, fondos permitidos) · paleta de marca · tipografías · reglas de fotografía/video · composición del vehículo (encuadres, ángulos, horizonte) · uso de fondos generados · estilo de texto en pieza · música/audio · lockups con distribuidor.
 
 ## D. Prácticas operativas provisionales (pendiente de verificación; no son reglas de fábrica)
